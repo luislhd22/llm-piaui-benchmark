@@ -140,4 +140,4 @@ As principais dependências são:
 
 ## Contexto acadêmico
 
-Projeto desenvolvido como parte da atividade prática da disciplina **Tópicos em IA / PLN — 2026.2**, da UFPI, envolvendo execução local e avaliação de LLMs.
+Projeto desenvolvido como parte da atividade prática da disciplina **Tópicos em Inteligência Artificial — 2026.2**, da UFPI, envolvendo execução local e avaliação de LLMs.
