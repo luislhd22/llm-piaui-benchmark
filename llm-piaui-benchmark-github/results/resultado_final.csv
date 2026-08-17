@@ -1,0 +1,31 @@
+﻿Questão,Modelo,Resposta do modelo,Alternativa extraída,Gabarito,Resultado,Tempo (s)
+1,Llama 3.2 1B,A) Albertão,A,A,Correta,8.558
+2,Llama 3.2 1B,B) Agricultura,B,D,Errada,2.935
+3,Llama 3.2 1B,A) Sarah Menezes conquistou medalhade ouro no jud,A,B,Errada,4.205
+4,Llama 3.2 1B,C.,C,C,Correta,4.205
+5,Llama 3.2 1B,A) O Piauí faz fronteiras com os estados do Cear,A,E,Errada,4.787
+6,Llama 3.2 1B,A) A área total do estado do Piauí é de aproximadamente,A,B,Errada,4.033
+7,Llama 3.2 1B,A) A vegetação predominante no sul e sudeste do Pia,A,B,Errada,4.136
+8,Llama 3.2 1B,A) Vila Nova do Poty,A,A,Correta,3.479
+9,Llama 3.2 1B,A) O famoso sítio pré-histórico localizado no,A,E,Errada,4.588
+10,Llama 3.2 1B,A) O Estado conta com cinco tipos de formações vegetais: Manguez,A,C,Errada,4.341
+1,Qwen 3.5 2B,C,C,A,Errada,5.479
+2,Qwen 3.5 2B,B,B,D,Errada,5.021
+3,Qwen 3.5 2B,B,B,B,Correta,6.296
+4,Qwen 3.5 2B,C,C,C,Correta,2.475
+5,Qwen 3.5 2B,E,E,E,Correta,2.52
+6,Qwen 3.5 2B,A,A,B,Errada,6.251
+7,Qwen 3.5 2B,B,B,B,Correta,6.262
+8,Qwen 3.5 2B,C,C,A,Errada,5.794
+9,Qwen 3.5 2B,B,B,E,Errada,6.817
+10,Qwen 3.5 2B,D,D,C,Errada,2.479
+1,Gemma 3 1B,C,C,A,Errada,6.725
+2,Gemma 3 1B,C,C,D,Errada,4.022
+3,Gemma 3 1B,E,E,B,Errada,4.741
+4,Gemma 3 1B,C,C,C,Correta,5.334
+5,Gemma 3 1B,D,D,E,Errada,5.177
+6,Gemma 3 1B,C,C,B,Errada,4.775
+7,Gemma 3 1B,B,B,B,Correta,4.677
+8,Gemma 3 1B,C,C,A,Errada,4.418
+9,Gemma 3 1B,B,B,E,Errada,4.913
+10,Gemma 3 1B,E,E,C,Errada,4.884
